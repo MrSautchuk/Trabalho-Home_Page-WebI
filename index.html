@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt_br">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Page Modelo</title>
+
+    <!-- CSS Incluso -->
+    <link rel="stylesheet" href="bootstrap-5.3.8/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+  <header>
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+        <a class="navbar-brand" href="#">Breaking News Games</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+              <a class="nav-link" href="#">Login</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Downloads
+                </a>
+                <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Games</a></li>
+                <li><a class="dropdown-item" href="#">Launcher</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="#">Proximas Atualizações</a></li>
+                </ul>
+              </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+            <button class="btn btn-outline-success" type="submit">Search</button>
+            </form>
+          </div>
+        </div>
+      </nav>
+  </header>
+
+  <main>
+
+    <div class="row" style="margin: 100px;">  <!-- Título Novidades -->
+      <h2 class="titulo">Novidades</h2>
+    </div>
+
+
+    <div class="container-fluid vh-100" style="padding: 50px;">
+      <div class="row h-75">
+
+        <div class="col-md-7">  <!-- Gta -->
+          <div class="col h-100">
+            <div class="card text-bg-dark h-100" style="background-image: url(/assets/gta-6.png); background-size: cover;
+                background-position: center; background-repeat: no-repeat;">
+                <div class="card-img-overlay" id="GTA">
+                  <h2 class="card-title">Testes de GTA 6 no Nintendo Switch 2?</h2>
+                  <p class="card-text"><a href="https://viciados.net/gta-6-nintendo-switch-2-insider-revela-informacoes/" target="_blank" >Testes de GTA 6 no Nintendo Switch 2?</a></p>
+                  <p class="card-text"><small>Last updated 2 days ago</small></p>
+                </div>
+            </div>
+          </div>
+        </div>
+
+
+
+
+        <div class="col-md-5"> <!-- Gaward/Amoung -->
+
+          <div class="row h-50">  <!-- Gaward -->
+            <div class="card text-bg-dark" style="background-image: url(/assets/game_awards.png); background-size: cover;
+              background-position: center; background-repeat: no-repeat;">
+              <div class="card-img-overlay">
+                <h2 class="card-title">Primeira vez na história</h2>
+                <p class="card-text"><a href="https://www.tecmundo.com.br/voxel/502854-the-game-awards-2025-remove-jogo-da-votacao-pela-primeira-vez-na-historia.htm" target="_blank">The Game Awards 2025 remove jogo da votação</a></p>
+                <p class="card-text"><small>Last updated 1 day ago</small></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="row h-50">  <!-- Amoung -->
+            <div class="card text-bg-dark" style="background-image: url(/assets/AmongUs.png); background-size: cover;
+            background-position: center; background-repeat: no-repeat;">
+              <div class="card-img-overlay">
+                <h2 class="card-title">Among Us anuncia colaboração especial com Stardew Valley</h2>
+                <p class="card-text"><a href="https://br.ign.com/among-us/148437/news/o-crossover-que-ninguem-esperava-among-us-anuncia-colaboracao-especial-com-stardew-valley" target="_blank">O crossover que ninguém esperava</a></p>
+                <p class="card-text"><small>Last updated 3 mins ago</small></p>
+              </div>
+            </div>
+          </div>
+
+          </div>
+
+      </div>
+
+      <div class="row" id="verMais">  <!-- Ver Mais btn -->
+        <a href="ops.html">Ver Mais →</a>
+      </div>
+
+  </div>
+
+
+
+
+  <div id="Mobile" class="container-fluid vh-100 mt-4 p-5"> <!-- Container -->
+
+    <div class="row h-100">
+
+      <div class="col-md-8 h-100 d-flex flex-column"> <!-- Coluna Esquerda -->
+
+        <!-- Título Mobile -->
+          <div class="row mb-3 p-3">
+            <div class="col">
+              <h2 class="titulo">Mobile</h2>
+            </div>
+          </div>
+
+        <!-- Linha Cards Mobile -->
+          <div class="row flex-grow-1 p-2">
+            <div class="col-md-6 h-100">
+              <div class="card text-bg-dark h-100" 
+                  style="background-image: url(/assets/ananta.png); background-size: cover;
+                          background-position: center; background-repeat: no-repeat;">
+                <div class="card-img-overlay">
+                  <h5 class="card-title"><a href="https://www.terra.com.br/gameon/plataformas-e-consoles/ananta-o-aguardado-gta-de-anime-ressurge-com-trailer-de-sete-minutos-de-gameplay,befcc906f359bb94788e11630cabaaefbe04t456.html">Trailer novo de Ananta!!!</a></h5>
+                  <p class="card-text"><small>Last updated 2 weeks ago</small></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 h-100">
+              <div class="card text-bg-dark h-100" 
+                  style="background-image: url(/assets/Islanders.png); background-size: cover;
+                          background-position: center; background-repeat: no-repeat;">
+                <div class="card-img-overlay">
+                  <h5 class="card-title"><a href="https://pizzafria.ig.com.br/news/islanders-mobile-lancamento-ios-android/">Islanders Mobile!? Oba!</a></h5>
+                  <p class="card-text"><small>Last updated 9 days ago</small></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Título Jogos gratis -->
+          <div class="row my-2 p-3">
+            <div class="titulo" class="col">
+              <h2>Jogos Gratis da Semana</h2>
+            </div>
+          </div>
+
+          <!-- Linha Cards Jogos Gratis -->
+          <div class="row flex-grow-1 p-2">
+            <div class="col-md-6 h-100">
+              <div class="card text-bg-dark h-100" 
+                  style="background-image: url(/assets/steam.webp); background-size: cover;
+                          background-position: center; background-repeat: no-repeat;">
+                <div class="card-img-overlay">
+                  <h5 class="card-title"><a href="https://maxrender.com.br/artigo/steam-libera-quatro-jogos-gratis-nesta-semana-veja-os-destaques">Confira os jogos da gratis da semana Steam</a></h5>
+                  <p class="card-text"><small>Last updated 12 hours ago</small></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="card text-bg-dark h-100" 
+                  style="background-image: url(/assets/Epic-Games.webp); background-size: cover;
+                          background-position: center; background-repeat: no-repeat;">
+                <div class="card-img-overlay">
+                  <h5 class="card-title"><a href="https://gameplayscassi.com.br/wp-content/smush-webp/2022/07/Epic-Games-Store-lista-de-jogos-gratis-696x392.jpg.webp">Confira os jogos da gratis da semana Epic Games</a></h5>
+                  <p class="card-text"><small>Last updated 11 hours ago</small></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+      </div>
+
+
+  <div class="col-md-4 h-100 p-3" style="background-color: transparent;"> 
+    
+    <div class="d-flex flex-column h-100 bg-light rounded-4 shadow"> 
+
+        <div class="p-3 bg-dark text-white rounded-top-4">
+            <h3 class="mb-0">Mais Lidas</h3>
+        </div>
+        
+        <div class="list-group list-group-flush flex-grow-1 overflow-auto p-2"> 
+            
+            <a href="#" class="list-group-item list-group-item-action active list-group-item-light shadow-sm my-3 rounded">Lorem ipsum dolor sit amet</a>
+
+            <a href="#" class="list-group-item list-group-item-action active list-group-item-light shadow-sm my-3 rounded">Consectetuer adipiscing elit</a>
+
+            <a href="#" class="list-group-item list-group-item-action active list-group-item-light shadow-sm my-3 rounded">Maecenas porttitor congue massa</a>
+            <a href="#" class="list-group-item list-group-item-action active list-group-item-light shadow-sm my-3 rounded">Fusce posuere, magna sed pulvinar</a>
+            <a href="#" class="list-group-item list-group-item-action active list-group-item-light shadow-sm my-3 rounded">Nunc viverra imperdiet enim</a>
+            <a href="#" class="list-group-item list-group-item-action active list-group-item-light shadow-sm my-3 rounded">Proin pharetra nonummy pede</a>
+            <a href="#" class="list-group-item list-group-item-action active list-group-item-light shadow-sm my-3 rounded">Donec laoreet nonummy augue</a>
+            <a href="#" class="list-group-item list-group-item-action active list-group-item-light shadow-sm my-3 rounded">Suspendisse dapibus lorem</a>
+            <a href="#" class="list-group-item list-group-item-action active list-group-item-light shadow-sm my-3 rounded">Donec hendrerit, felis et imperdiet </a>
+        </div>
+    </div>
+</div>
+
+    </div>
+
+  </div>
+
+  <footer class="bg-light text-black py-4">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4 mb-3">
+        <h5>Sobre Nós</h5>
+        <p>Site de Noticias Nerds</p>
+      </div>
+      <div class="col-md-4 mb-3">
+        <h5>Links Úteis</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-black">Política de Privacidade</a></li>
+          <li><a href="#" class="text-black">Termos de Uso</a></li>
+          <li><a href="#" class="text-black">Contato</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4 mb-3">
+        <h5>Inscreva-se</h5>
+        <form>
+          <div class="input-group">
+            <input type="email" class="form-control" placeholder="Seu e-mail">
+            <button class="btn" type="button" style="background-color: lightblue;">Inscrever</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="text-center mt-3">
+      <p class="mb-0">&copy; 2025. Todos os direitos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+
+
+</main>
+
+
+<script src="bootstrap-5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
